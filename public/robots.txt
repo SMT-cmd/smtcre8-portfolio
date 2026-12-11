@@ -1,3 +1,11 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+
+# Model-training and bulk-dataset crawlers. Public search and link previews
+# keep the site's existing rules.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+Disallow: /

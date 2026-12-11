@@ -1,0 +1,15 @@
+SMTCRE8 content use notice
+
+You may browse the public website and share links to it. Standard indexing
+of public pages by search engines and normal social or messaging link previews
+are welcome, subject to our published crawler preferences.
+
+Permission is required before scraping, bulk downloading, rehosting, selling,
+redistributing, or using content we own to train AI models. Use an approved
+interface or request permission through the site's normal contact channel.
+Do not use automated collection to access private accounts or member content.
+
+This notice does not override rights granted by a separate license, permission
+from the relevant rights holder, or applicable law. Third-party materials
+remain subject to their own terms. The notice does not change account access
+or the way existing privacy protections work.
